@@ -1,0 +1,3 @@
+# No external dependencies — agent.py uses Python stdlib only
+# (urllib, json, threading, re, logging)
+# This file exists to satisfy Railway's Python detection.
